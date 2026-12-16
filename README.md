@@ -11,6 +11,11 @@
   <img src="https://img.shields.io/badge/Enfoque-Desarrollo%20seguro-0f172a?style=flat-square" alt="Desarrollo seguro"/>
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/nicolas-rivero-b83745a7/"><img src="https://img.shields.io/badge/LinkedIn-Nicol%C3%A1s%20Rivero-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:nrdevapp@gmail.com"><img src="https://img.shields.io/badge/Email-nrdevapp%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
+
 ---
 
 ## Sobre mí
@@ -45,20 +50,20 @@ de riesgos. Complemento el desarrollo con auditorías técnicas de equipos y red
 
 ## Certificaciones
 
-| Certificación | Emisor | Fecha | Credencial |
+| Certificación | Emisor | Fecha | Plataforma |
 | :--- | :--- | :---: | :---: |
-| Foundations of Cybersecurity | Google · Coursera | Jul 2026 | [Verificar](https://coursera.org/verify/7RCDUK46VROL) |
-| Play It Safe: Manage Security Risks | Google · Coursera | Jul 2026 | [Verificar](https://coursera.org/verify/5NH9FZIWHVZC) |
-| Connect and Protect: Networks and Network Security | Google · Coursera | Jul 2026 | [Verificar](https://coursera.org/verify/KW7J3KFZGF9D) |
-| Tools of the Trade: Linux and SQL | Google · Coursera | Ago 2026 | [Verificar](https://coursera.org/verify/8UG578ALJLYO) |
-| Assets, Threats, and Vulnerabilities | Google · Coursera | Sep 2026 | [Verificar](https://coursera.org/verify/ZAGUVSL3PDSU) |
-| Ciberseguridad: Phishing y Fraude Digital — 12 h, nota 7,0 | CEA · Contraloría General de la República de Chile | Jul 2026 | — |
-| Hacking Ético: de 0 a Hackear Aplicaciones — 6 h | Máster de Ciberseguridad y Hacking Ético | Oct 2026 | — |
+| Foundations of Cybersecurity | Google · Coursera | Jul 2026 | Coursera |
+| Play It Safe: Manage Security Risks | Google · Coursera | Jul 2026 | Coursera |
+| Connect and Protect: Networks and Network Security | Google · Coursera | Jul 2026 | Coursera |
+| Tools of the Trade: Linux and SQL | Google · Coursera | Ago 2026 | Coursera |
+| Assets, Threats, and Vulnerabilities | Google · Coursera | Sep 2026 | Coursera |
+| Ciberseguridad: Phishing y Fraude Digital — 12 h, nota 7,0 | CEA · Contraloría General de la República de Chile | Jul 2026 | Academia CEA |
+| Hacking Ético: de 0 a Hackear Aplicaciones — 6 h | Máster de Ciberseguridad y Hacking Ético | Oct 2026 | Certificado de asistencia |
 
 ## Proyectos
 
 > Los repositorios de clientes son **privados**: contienen respaldos confidenciales y no se publican.
-> Si necesitás referencias de trabajos anteriores, contactame por GitHub.
+> Si necesitás referencias de trabajos anteriores, escribime a **nrdevapp@gmail.com** o por [LinkedIn](https://www.linkedin.com/in/nicolas-rivero-b83745a7/).
 
 ---
 
