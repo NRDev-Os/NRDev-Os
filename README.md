@@ -51,15 +51,15 @@ de riesgos. Complemento el desarrollo con auditorías técnicas de equipos y red
 
 ## Certificaciones
 
-| Certificación | Emisor | Fecha | Plataforma |
+| Certificación | Emisor | Fecha | Credencial |
 | :--- | :--- | :---: | :---: |
-| Foundations of Cybersecurity | Google · Coursera | Jul 2026 | Coursera |
-| Play It Safe: Manage Security Risks | Google · Coursera | Jul 2026 | Coursera |
-| Connect and Protect: Networks and Network Security | Google · Coursera | Jul 2026 | Coursera |
-| Tools of the Trade: Linux and SQL | Google · Coursera | Ago 2026 | Coursera |
-| Assets, Threats, and Vulnerabilities | Google · Coursera | Sep 2026 | Coursera |
-| Ciberseguridad: Phishing y Fraude Digital — 12 h, nota 7,0 | CEA · Contraloría General de la República de Chile | Jul 2026 | Academia CEA |
-| Hacking Ético: de 0 a Hackear Aplicaciones — 6 h | Máster de Ciberseguridad y Hacking Ético | Oct 2026 | Certificado de asistencia |
+| Foundations of Cybersecurity | Google · Coursera | Jul 2026 | [Verificar](https://www.coursera.org/account/accomplishments/verify/7RCDUK46VR0L) |
+| Play It Safe: Manage Security Risks | Google · Coursera | Jul 2026 | [Verificar](https://www.coursera.org/account/accomplishments/verify/5NH9FZIWHVZC) |
+| Connect and Protect: Networks and Network Security | Google · Coursera | Jul 2026 | [Verificar](https://www.coursera.org/account/accomplishments/verify/KW7J3KFZGF9D) |
+| Tools of the Trade: Linux and SQL | Google · Coursera | Ago 2026 | [Verificar](https://www.coursera.org/account/accomplishments/verify/8UG578ALJLY0) |
+| Assets, Threats, and Vulnerabilities | Google · Coursera | Sep 2026 | [Verificar](https://www.coursera.org/account/accomplishments/verify/ZAGUVSL3PDSU) |
+| Ciberseguridad: Phishing y Fraude Digital — 12 h, nota 7,0 | CEA · Contraloría General de la República de Chile | Jul 2026 | — |
+| Hacking Ético: de 0 a Hackear Aplicaciones — 6 h | Máster de Ciberseguridad y Hacking Ético | Oct 2026 | — |
 
 ## Proyectos
 
